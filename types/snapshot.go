@@ -43,7 +43,7 @@ type SnapshotFile struct {
 	FileName    string      `json:"file_name"`
 	DownloadURL string      `json:"download_url,omitempty"`
 	Slot        uint64      `json:"slot"`
-	BaseSlot    uint64      `json:"base_slot,omitempty"`
+	BaseSlot    uint64      `json:"base_slot"
 	Hash        solana.Hash `json:"hash"`
 	Ext         string      `json:"ext"`
 
